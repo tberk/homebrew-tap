@@ -1,6 +1,6 @@
 cask "authbar" do
-  version "1.3.2"
-  sha256 "518caa00435235cd27dd70842fb928fab9d8200b83930e07acfc44b949126d4e"
+  version "1.4.0"
+  sha256 "48acf96bba64218c2abef86c370f6bc663140c2f02f5d397bf560da6867b0f11"
 
   url "https://github.com/tberk/authbar/releases/download/v#{version}/AuthBar-#{version}.zip"
   name "AuthBar"
